@@ -26,6 +26,7 @@ MySimpleBackend/
 │   └── NotionTask.cs
 ├── Program.cs           # Application Startup & DI Configuration
 └── appsettings.json     # Configuration & Environment Variables
+```
 
 ---
 
